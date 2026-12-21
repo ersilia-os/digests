@@ -5,6 +5,7 @@ Digests of relevance to the Ersilia Open Source Initiative
 
 ## Literature digests
 
+- [2026-12-21](literature/26-12-21-literature-digest.md)
 - [2026-12-14](literature/26-12-14-literature-digest.md)
 - [2026-12-07](literature/26-12-07-literature-digest.md)
 - [2026-11-30](literature/26-11-30-literature-digest.md)
